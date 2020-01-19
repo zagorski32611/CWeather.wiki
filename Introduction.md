@@ -19,22 +19,20 @@ Additionally, I used this application to implement an insertion sort algorithm o
 
 
 ## Home Screen:
+`Welcome to the Weather App. Here is the current weather:`
+`The current temprature is 16.76 with a dew point of 14.6 and humidity of 0.91`
+`Daily Summary: Mixed precipitation today through Saturday.`
+`Current Precip Probability: 0`
+`The current wind speed is: 17.22 mph with gusts up to 25.94 mph out of the North East`
+`The nearest storm is 5 miles away and moving to the North East`
+`Almanac information: `
+ `Sunrise: 1/19/20 7:50:00 AM `
+ `Sunset: 1/19/20 5:27:00 PM`
 
-`
-Welcome to the Weather App. Here is the current weather:
-The current temprature is 16.76 with a dew point of 14.6 and humidity of 0.91
-Daily Summary: Mixed precipitation today through Saturday.
-Current Precip Probability: 0
-The current wind speed is: 17.22 mph with gusts up to 25.94 mph out of the North East
-The nearest storm is 5 miles away and moving to the North East
-Almanac information: 
- Sunrise: 1/19/20 7:50:00 AM 
- Sunset: 1/19/20 5:27:00 PM
-
- Moon Phase: 0.84
+ `Moon Phase: 0.84`
 
 
- Please Select an option:
-1: 7 Day Forecast 	 2: Historical Weather (in development) 	 e: exit the program
-`
+ `Please Select an option:`
+`1: 7 Day Forecast 	 2: Historical Weather (in development) 	 e: exit the program`
+
  
