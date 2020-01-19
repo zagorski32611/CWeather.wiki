@@ -17,6 +17,13 @@ My goal with this project is to learn how to use .NET Core to send API calls, ma
 
 Additionally, I used this application to implement an insertion sort algorithm on a 2-dimensional list. 
 
+## Use Case
+
+While the world does not need another console application, I decided this was the best choice.
+
+Here in Cleveland, the weather changes constantly and I always wonder "wasn't warm last week?" or "it hasn't snowed a lot", "when was it 70 degrees last?"
+
+This application will save DarkSky's comprehenive weather data in a SQL Server database each time the app runs and allows me to search it based on a growing list of criteria. 
 
 ## Home Screen:
 `Welcome to the Weather App. Here is the current weather:`
